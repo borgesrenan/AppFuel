@@ -5,6 +5,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/background"
     tools:context=".ConsumptionActivity">
 
     <androidx.constraintlayout.widget.ConstraintLayout
@@ -59,6 +60,7 @@
             android:id="@+id/txtConsumption"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:fontFamily="@font/poppins_medium"
             android:text="Car Fuel Consumption"
             android:textSize="20sp"
             android:textStyle="bold" />
@@ -68,6 +70,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
+            android:fontFamily="@font/poppins_medium"
             android:text="Step 3 of 3"
             android:textColor="@color/red"
             android:textSize="13sp"
@@ -85,6 +88,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:background="@drawable/rounded_bg_editbox"
+                android:fontFamily="@font/poppins_medium"
                 android:hint="e.g: 12 KM/L"
                 android:inputType="number"
                 android:maxLength="2"
